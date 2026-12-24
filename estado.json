@@ -1,15 +1,6 @@
 {
   "ultimo_radar": "2026-08-26T20:42:29.355756+00:00",
   "titulares_vistos": [
-    "9eb460cc8bb5755a",
-    "cc9fefa2bef79056",
-    "60054341a90a237b",
-    "be78714072c6c152",
-    "f2adaf4195ad3cdc",
-    "0e289744e8a83d79",
-    "19cb9279c9732157",
-    "6527e3fc74d969ca",
-    "3d200d886c1f9907",
     "d02149fbfd5e9a8b",
     "eefec273b32445ff",
     "b167d5962dc82608",
@@ -200,14 +191,23 @@
     "ef20e52bf4d860f8",
     "a8ee0dfac3b83ec2",
     "1f8b17abd599142d",
-    "890a7d28de264281"
+    "890a7d28de264281",
+    "ca4e70c8e2aaac37",
+    "08549a054642243b",
+    "50702c1facdfd286",
+    "c0c13f83ad485a1a",
+    "514bf4e0a5040b18",
+    "241172146e706ddb",
+    "2ef08afd8751b18d",
+    "6602f24f44a5da37",
+    "3de1cdc7df8c771d"
   ],
   "ultimos_valores": {},
   "envios": {
     "brief_diario": "2026-12-23"
   },
   "alertas_enviadas": {
-    "cerca_bajo:TLT": "2026-12-21T21:25:22.061908+00:00",
+    "cerca_bajo:TLT": "2026-12-24T01:06:27.368523+00:00",
     "caida:MU": "2026-12-18T17:57:55.701695+00:00",
     "subida:META": "2026-09-21T17:30:34.932112+00:00",
     "nivel_bajo:TLT": "2026-10-09T23:00:46.285811+00:00",
